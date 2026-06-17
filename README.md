@@ -56,14 +56,6 @@ Tech: Linux, systemd, Bash, Git
 
 GitHub: github.com/world-wide-dev/nutcracker
 
-### VoIP Provider Field Notes
-
-Documentation project covering VoIP provider limitations, support escalation paths, service behavior, and operational troubleshooting.
-
-Tech: VoIP, Networking, Documentation 
-
-GitHub: github.com/world-wide-dev/voip-provider-field-notes
-
 ### ChatGPT Export
 
 Browser extension for exporting, organizing, and preserving ChatGPT conversation history for long-term archival and knowledge management.
@@ -71,6 +63,14 @@ Browser extension for exporting, organizing, and preserving ChatGPT conversation
 Tech: JavaScript, Chrome 
 
 GitHub: github.com/world-wide-dev/chatgpt-export
+
+### VoIP Provider Field Notes
+
+Documentation project covering VoIP provider limitations, support escalation paths, service behavior, and operational troubleshooting.
+
+Tech: VoIP, Networking, Documentation 
+
+GitHub: github.com/world-wide-dev/voip-provider-field-notes
 
 ---
 
