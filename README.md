@@ -18,6 +18,15 @@ Infrastructure-focused technical professional with a strong interest in Linux sy
 - SSL/TLS
 - Apache HTTP Server & Reverse Proxy
 - Networking fundamentals
+- Virtualization (Proxmox VE)
+
+### Automation & Monitoring
+
+- Infrastructure automation
+- Ansible
+- System monitoring
+- Prometheus
+- Grafana
 
 ### Containers & DevOps
 
